@@ -12,6 +12,7 @@ require (
 	github.com/dvsekhvalnov/jose2go v1.5.0
 	github.com/gogo/protobuf v1.3.3
 	github.com/golang/protobuf v1.5.3
+	github.com/google/btree v1.1.2
 	github.com/google/gofuzz v1.2.0
 	github.com/gorilla/mux v1.8.0
 	github.com/grpc-ecosystem/grpc-gateway v1.16.0
@@ -77,7 +78,6 @@ require (
 	github.com/golang/glog v1.1.0 // indirect
 	github.com/golang/groupcache v0.0.0-20210331224755-41bb18bfe9da // indirect
 	github.com/golang/snappy v0.0.5-0.20220116011046-fa5810519dcb // indirect
-	github.com/google/btree v1.1.2 // indirect
 	github.com/google/flatbuffers v1.12.1 // indirect
 	github.com/google/orderedcode v0.0.1 // indirect
 	github.com/google/uuid v1.3.0 // indirect
@@ -154,20 +154,22 @@ require (
 replace (
 	// Use the cosmos-flavored keyring library
 	github.com/99designs/keyring => github.com/cosmos/keyring v1.1.7-0.20210622111912-ef00f8ac3d76
-	github.com/CosmWasm/wasmvm => github.com/cryptobadass/plume-wasmvm v1.0.0
+	github.com/CosmWasm/wasmvm => github.com/cryptobadass/plume-wasmvm v1.5.4-plume.0.0.3
 	github.com/confio/ics23/go => github.com/cosmos/cosmos-sdk/ics23/go v0.8.0
-	github.com/cosmos/cosmos-sdk => github.com/cryptobadass/plume-cosmos v1.0.0
-	github.com/cosmos/iavl => github.com/cryptobadass/plume-iavl v1.0.0
-	github.com/cosmos/ibc-go/v3 => github.com/cryptobadass/plume-ibc-go/v3 v3.0.0
+	github.com/cosmos/cosmos-sdk => github.com/cryptobadass/plume-cosmos v1.0.8
+	github.com/cosmos/iavl => github.com/cryptobadass/plume-iavl v0.1.9
+	github.com/cosmos/ibc-go/v3 => github.com/cryptobadass/plume-ibc-go/v3 v3.3.6
 	// Fix upstream GHSA-h395-qcrw-5vmq vulnerability.
 	// TODO Remove it: https://github.com/cosmos/cosmos-sdk/issues/10409
 	github.com/gin-gonic/gin => github.com/gin-gonic/gin v1.7.0
 	// latest grpc doesn't work with with our modified proto compiler, so we need to enforce
 	// the following version across all dependencies.
 	github.com/gogo/protobuf => github.com/regen-network/protobuf v1.3.3-alpha.regen.1
-	github.com/plume-protocol/plume-db => github.com/cryptobadass/plume-db v1.0.0
+	// v1.0.1 -> v0.0.46
+	github.com/plume-protocol/plume-db => github.com/cryptobadass/plume-db v1.0.1
 	github.com/plume-protocol/plume-tm-db => github.com/cryptobadass/plume-tm-db v1.0.0
-	github.com/tendermint/tendermint => github.com/cryptobadass/plume-tendermint v1.0.0
+	// v1.0.4 -> v0.5.4
+	github.com/tendermint/tendermint => github.com/cryptobadass/plume-tendermint v1.0.4
 	github.com/tendermint/tm-db => github.com/cryptobadass/tm-db v1.0.0
 	google.golang.org/grpc => google.golang.org/grpc v1.33.2
 )

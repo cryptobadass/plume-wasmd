@@ -67,6 +67,7 @@ type StakingKeeper interface {
 	HasReceivingRedelegation(ctx sdk.Context,
 		delAddr sdk.AccAddress, valDstAddr sdk.ValAddress) bool
 	GetUnbondingDelegation(ctx sdk.Context, delAddr sdk.AccAddress, valAddr sdk.ValAddress) (stakingtypes.UnbondingDelegation, bool)
+	GetUnbondingDelegations(ctx sdk.Context, delegator sdk.AccAddress, maxRetrieve uint16) []stakingtypes.UnbondingDelegation
 }
 
 // ChannelKeeper defines the expected IBC channel keeper
@@ -103,6 +104,10 @@ type CapabilityKeeper interface {
 
 type ParamsKeeper interface {
 	GetCosmosGasParams(ctx sdk.Context) paramstypes.CosmosGasParams
+}
+
+type UpgradeKeeper interface {
+	GetDoneHeight(ctx sdk.Context, upgrade string) int64
 }
 
 // ICS20TransferPortSource is a subset of the ibc transfer keeper.
