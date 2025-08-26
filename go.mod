@@ -165,9 +165,9 @@ replace (
 	// latest grpc doesn't work with with our modified proto compiler, so we need to enforce
 	// the following version across all dependencies.
 	github.com/gogo/protobuf => github.com/regen-network/protobuf v1.3.3-alpha.regen.1
-	// v1.0.1 -> v0.0.46
-	github.com/plume-protocol/plume-db => github.com/cryptobadass/plume-db v1.0.1
-	github.com/plume-protocol/plume-tm-db => github.com/cryptobadass/plume-tm-db v1.0.0
+	// v1.0.6 -> v0.0.51
+	github.com/plume-protocol/plume-db => github.com/cryptobadass/plume-db v1.0.6
+	github.com/plume-protocol/plume-tm-db => github.com/cryptobadass/plume-tm-db v1.0.1
 	// v1.0.4 -> v0.5.4
 	github.com/tendermint/tendermint => github.com/cryptobadass/plume-tendermint v1.0.4
 	github.com/tendermint/tm-db => github.com/cryptobadass/tm-db v1.0.0
