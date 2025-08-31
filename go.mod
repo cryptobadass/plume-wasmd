@@ -157,7 +157,7 @@ replace (
 	github.com/CosmWasm/wasmvm => github.com/cryptobadass/plume-wasmvm v1.5.4-plume.0.0.3
 	github.com/confio/ics23/go => github.com/cosmos/cosmos-sdk/ics23/go v0.8.0
 	github.com/cosmos/cosmos-sdk => github.com/cryptobadass/plume-cosmos v1.0.8
-	github.com/cosmos/iavl => github.com/cryptobadass/plume-iavl v0.1.9
+	github.com/cosmos/iavl => github.com/cryptobadass/plume-iavl v1.0.3
 	github.com/cosmos/ibc-go/v3 => github.com/cryptobadass/plume-ibc-go/v3 v3.3.6
 	// Fix upstream GHSA-h395-qcrw-5vmq vulnerability.
 	// TODO Remove it: https://github.com/cosmos/cosmos-sdk/issues/10409
@@ -166,7 +166,7 @@ replace (
 	// the following version across all dependencies.
 	github.com/gogo/protobuf => github.com/regen-network/protobuf v1.3.3-alpha.regen.1
 	// v1.0.6 -> v0.0.51
-	github.com/plume-protocol/plume-db => github.com/cryptobadass/plume-db v1.0.6
+	github.com/plume-protocol/plume-db => github.com/cryptobadass/plume-db v1.0.7
 	github.com/plume-protocol/plume-tm-db => github.com/cryptobadass/plume-tm-db v1.0.1
 	// v1.0.4 -> v0.5.4
 	github.com/tendermint/tendermint => github.com/cryptobadass/plume-tendermint v1.0.4
